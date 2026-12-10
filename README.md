@@ -12,7 +12,7 @@ Visit this URL to check the service's health: https://demo-tvmn.work.gd/v1/healt
 | PATCH  | /v1/movies/{id}     | Partially update a movie by ID                         |
 | DELETE | /v1/movies/{id}     | Delete a movie by ID                                   |
 | POST   | /v1/users           | Add a user                                             |
-| PUT    | /v1/users/activated | Activate a user // disabled due to sending email problems |
+| PUT    | /v1/users/activated | Activate a user // disabled due to VM blocking SMTP ports|
 | POST   | /v1/tokens/authen   | Create a new authentication token                      |
 
 ### Demo with cURL:
